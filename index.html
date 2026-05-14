@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=1440" />
-<title>Okosgyógyászat — Smartmedical új weboldal · Látványterv</title>
+<title>Smartmedical — Okosgyógyászat · Otthongyógyászat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@10..48,400;10..48,500;10..48,600;10..48,700&family=Manrope:wght@400;500;600;700;800&display=swap">
@@ -15,11 +15,11 @@
 <div class="util-bar">
   <div class="container util-bar__inner">
     <div class="util-bar__left">
-      <a href="#" class="util-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>1138 Budapest, Váci út 178. — térkép</a>
+      <a href="#" class="util-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>1138 Budapest, Váci út 178. — útvonal</a>
       <span class="util-divider"></span>
       <a href="tel:+3617000000" class="util-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>+36 1 700 0000</a>
       <span class="util-divider"></span>
-      <a href="mailto:info@okosgyogyaszat.hu" class="util-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@okosgyogyaszat.hu</a>
+      <a href="mailto:info@smartmedical.hu" class="util-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@smartmedical.hu</a>
     </div>
     <div class="util-bar__right">
       <span class="util-pill"><span class="dot dot--open"></span>Nyitva — Üzlet 10:00–18:00</span>
@@ -33,27 +33,17 @@
 <!-- ============================================================= HEADER ============================================================= -->
 <header class="header">
   <div class="container header__inner">
-    <a href="#" class="logo" aria-label="Okosgyógyászat">
-      <span class="logo__mark" aria-hidden="true">
-        <svg viewBox="0 0 36 36" fill="none">
-          <path d="M18 4c7.7 0 14 6.3 14 14s-6.3 14-14 14S4 25.7 4 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <path d="M11 18h14M18 11v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="18" cy="18" r="3" fill="currentColor"/>
-        </svg>
-      </span>
-      <span class="logo__type">
-        <span class="logo__name">okos<em>gyógyászat</em></span>
-        <span class="logo__tag">smartmedical · 2009 óta</span>
-      </span>
+    <a href="#" class="logo" aria-label="Smartmedical">
+      <img src="img/logo.png" alt="Smart Medical &amp; Home — Az egészséged a kezedben van." class="logo-img logo-img--header" />
     </a>
 
     <form class="searchbar" role="search" onsubmit="return false">
       <svg class="searchbar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" placeholder="Keress termékre, márkára vagy panaszra — pl. „vérnyomásmérő Bluetooth"" />
+      <input type="search" placeholder="Keress termékre, márkára vagy panaszra — pl. „vérnyomásmérő Bluetooth&quot;" />
       <div class="searchbar__chips">
         <span class="chip">EKG</span>
         <span class="chip">lábmasszírozó</span>
-        <span class="chip">CPAP</span>
+        <span class="chip">Baby O2</span>
       </div>
       <button class="searchbar__btn" type="submit">Keresés</button>
     </form>
@@ -76,10 +66,72 @@
     </div>
   </div>
 
-  <!-- ============================================================= BUTTON-STYLE CATEGORY MENU (2 rows) ============================================================= -->
+  <!-- BUTTON-STYLE CATEGORY MENU -->
   <nav class="navbtns" aria-label="Kategóriák">
     <div class="container navbtns__inner">
       <div class="navbtns__row navbtns__row--cats">
+
+        <!-- ===== MEGA MENU — Összes kategória ===== -->
+        <div class="has-mega">
+          <a href="#" class="navbtn navbtn--mega" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Összes kategória</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="mega" role="menu">
+            <div class="mega__grid">
+              <div class="mega__col">
+                <h6>Okosgyógyászat <span class="count">16 kategória · 412 termék</span></h6>
+                <ul class="mega__list">
+                  <li><a href="#">Aktivitásmérők</a></li>
+                  <li><a href="#" class="is-hot">EKG diagnosztika <span class="pill">TOP</span></a></li>
+                  <li><a href="#">Allergia, légúti problémák</a></li>
+                  <li><a href="#">Infra lázmérő</a></li>
+                  <li><a href="#">Alvási apnoe — Légzésfigyelő</a></li>
+                  <li><a href="#">Naipo masszírozó</a></li>
+                  <li><a href="#">Alvási apnoe — APAP · CPAP</a></li>
+                  <li><a href="#">Okosmérleg</a></li>
+                  <li><a href="#">B-Cure lágylézer</a></li>
+                  <li><a href="#">Pulzoximéter</a></li>
+                  <li><a href="#">Baba-mama</a></li>
+                  <li><a href="#">Safe Laser fényterápia</a></li>
+                  <li><a href="#">Tartásjavító</a></li>
+                  <li><a href="#">Tens-EMS Elektrostimulátor</a></li>
+                  <li><a href="#">Vércukorszintmérő</a></li>
+                  <li><a href="#" class="is-hot">Vérnyomásmérő <span class="pill">TOP</span></a></li>
+                </ul>
+              </div>
+              <div class="mega__col">
+                <h6>Otthongyógyászat <span class="count">12 kategória · 318 termék</span></h6>
+                <ul class="mega__list">
+                  <li><a href="#">Baba-Mama termékek</a></li>
+                  <li><a href="#">Ortézisek, rögzítők</a></li>
+                  <li><a href="#">Betegápolás</a></li>
+                  <li><a href="#">Otthoni wellness termékek</a></li>
+                  <li><a href="#">Diagnosztikai eszközök</a></li>
+                  <li><a href="#">Oxigén koncentrátor</a></li>
+                  <li><a href="#">Fájdalomcsillapítás, tapaszok</a></li>
+                  <li><a href="#">Szájmaszkok</a></li>
+                  <li><a href="#">Gyógyászati segédeszközök</a></li>
+                  <li><a href="#">Szépségápolás</a></li>
+                  <li><a href="#">Légtisztítók, párásítók</a></li>
+                  <li><a href="#">Önellenőrző gyorstesztek</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mega__foot">
+              <div class="mega__foot-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Nem találod, amit keresel? Az üzletben élőben is megnézheted — Váci út 178.
+              </div>
+              <div class="mega__foot-right">
+                <a href="#" class="btn btn--ghost btn--sm">Választási segéd</a>
+                <a href="#" class="btn btn--primary btn--sm">Akciós termékek →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <a href="#" class="navbtn navbtn--active">
           <span class="navbtn__ico" data-ico="smart"></span>
           <span>Okosgyógyászat</span>
@@ -90,18 +142,6 @@
           <span>Otthongyógyászat</span>
         </a>
         <a href="#" class="navbtn">
-          <span class="navbtn__ico" data-ico="diag"></span>
-          <span>Orvosdiagnosztika</span>
-        </a>
-        <a href="#" class="navbtn">
-          <span class="navbtn__ico" data-ico="brand"></span>
-          <span>Galvani</span>
-        </a>
-        <a href="#" class="navbtn">
-          <span class="navbtn__ico" data-ico="brand"></span>
-          <span>Lifen</span>
-        </a>
-        <a href="#" class="navbtn">
           <span class="navbtn__ico" data-ico="iot"></span>
           <span>Okos otthon</span>
         </a>
@@ -110,7 +150,36 @@
           <span>Akciók</span>
           <em>−40%</em>
         </a>
-        <a href="#" class="navbtn navbtn--more">Összes kategória<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></a>
+
+        <!-- ===== Gyártók dropdown ===== -->
+        <div class="has-mega" style="margin-left:auto;">
+          <a href="#" class="navbtn" aria-haspopup="true" aria-expanded="false">
+            <span class="navbtn__ico" data-ico="brand"></span>
+            <span>Gyártók</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="gyarto" role="menu">
+            <h6 class="gyarto__head">Hivatalos magyarországi forgalmazás</h6>
+            <div class="gyarto__grid">
+              <a href="#" class="is-feat">Viatom <em>okos</em></a>
+              <a href="#" class="is-feat">Naipo <em>masszírozó</em></a>
+              <a href="#">B-Cure <em>lézer</em></a>
+              <a href="#">Safe Laser <em>fényterápia</em></a>
+              <a href="#">Wellue <em>EKG</em></a>
+              <a href="#">Babytone <em>baba-mama</em></a>
+              <a href="#">Beurer</a>
+              <a href="#">Microlife</a>
+              <a href="#">Omron</a>
+              <a href="#">iHealth</a>
+              <a href="#">Rossmax</a>
+              <a href="#">Olympia</a>
+            </div>
+            <div class="mega__foot" style="margin-top:18px;">
+              <div class="mega__foot-left">42 márka · 730+ termék</div>
+              <a href="#" class="btn btn--primary btn--sm">Összes gyártó →</a>
+            </div>
+          </div>
+        </div>
       </div>
       <div class="navbtns__row navbtns__row--info">
         <a href="#" class="navlink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Zm9-4v4l3 2"/></svg>24 órán belüli kiszállítás</a>
@@ -126,88 +195,44 @@
   </nav>
 </header>
 
-<!-- ============================================================= HERO ============================================================= -->
-<section class="hero">
-  <div class="container hero__grid">
-    <div class="hero__main">
-      <div class="hero__badge">
-        <span class="hero__badge-dot"></span>
-        Új generációs okosgyógyászat — Magyarország piacvezető importőre
-      </div>
-      <h1 class="hero__title">
-        Otthonod a legjobb<br/>
-        <em>egészségügyi rendelő.</em>
-      </h1>
-      <p class="hero__lede">
-        Klinikai pontosságú okoseszközök applikációval — vérnyomás, EKG, alvás, légzés, mozgás. Mi vagyunk az importőr, így a szakmai válasz, a szerviz és a 24 órás szállítás is innen érkezik.
-      </p>
-      <div class="hero__cta">
-        <a href="#" class="btn btn--primary">Termékek böngészése
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-6 6 6-6 6"/></svg>
-        </a>
-        <a href="#" class="btn btn--ghost">EKG kisokos — segítünk választani</a>
-      </div>
-      <div class="hero__trust">
-        <div class="trust">
-          <div class="trust__stars" aria-label="5.0 csillag">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.6 4.3L18 21l-6-4-6 4 1.6-7.7L2 9h7z"/></svg>
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.6 4.3L18 21l-6-4-6 4 1.6-7.7L2 9h7z"/></svg>
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.6 4.3L18 21l-6-4-6 4 1.6-7.7L2 9h7z"/></svg>
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.6 4.3L18 21l-6-4-6 4 1.6-7.7L2 9h7z"/></svg>
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.6 4.3L18 21l-6-4-6 4 1.6-7.7L2 9h7z"/></svg>
-          </div>
-          <div>
-            <strong>5.0/5.0</strong> · Árukereső<br/>
-            <span class="trust__sub">2 142 hiteles vásárlói értékelés</span>
+<!-- ============================================================= HERO BANNER ============================================================= -->
+<section class="heroban">
+  <div class="heroban__strip">
+    <div class="heroban__slide">
+      <img src="img/banner-babyo2.webp" alt="Babytone Baby O2 — légzésfigyelő okos zokni" />
+      <div class="heroban__content">
+        <div class="heroban__copy">
+          <span class="heroban__eyebrow">A hét újdonsága · Babytone</span>
+          <h1 class="heroban__title">Kövesd nyomon azt, aki <em>igazán fontos</em> számodra.</h1>
+          <p class="heroban__lede">A Baby O2 légzésfigyelő okos zokni 1 percenként méri csecsemőd véroxigén-szintjét és pulzusát — applikáció riaszt, ha eltérést érzékel. Hivatalos magyarországi forgalmazó.</p>
+          <div class="heroban__cta">
+            <a href="#" class="btn btn--primary">Megnézem a Baby O2-t
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#" class="btn btn--ghost">Bemutató videó · 90 mp</a>
           </div>
         </div>
-        <div class="trust trust--alt">
-          <div class="trust__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <div>
-            <strong>Márkaképviselet</strong><br/>
-            <span class="trust__sub">14 év — szerviz garantáltan nálunk</span>
+      </div>
+
+      <!-- floating card -->
+      <div class="heroban__card">
+        <div class="heroban__card-img"><img src="img/prod-checkme-pro.webp" alt="Viatom Checkme Pro" /></div>
+        <div>
+          <div class="heroban__card-brand">Viatom · új</div>
+          <div class="heroban__card-title">Checkme Pro egészségmonitor</div>
+          <div class="heroban__card-price">
+            <span class="price__old">79 900 Ft</span>
+            <span class="price__new">69 900 Ft</span>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Featured device card -->
-    <aside class="hero__card">
-      <div class="hero__card-media">
-        <div class="ph ph--device">
-          <div class="ph__screen">
-            <div class="ph__metric"><span>128</span><span class="ph__metric-unit">/ 82</span></div>
-            <div class="ph__metric-label">vérnyomás · mmHg</div>
-            <div class="ph__graph">
-              <svg viewBox="0 0 200 60" preserveAspectRatio="none">
-                <path d="M0 40 L20 38 L30 30 L35 50 L40 12 L50 42 L65 36 L90 38 L110 30 L125 48 L135 14 L145 42 L165 36 L200 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <div class="ph__pill">SpO₂ 98%</div>
-            <div class="ph__pill ph__pill--alt">72 BPM</div>
-          </div>
-          <div class="ph__base"></div>
-        </div>
-        <span class="hero__card-flag">A hét készüléke</span>
-      </div>
-      <div class="hero__card-body">
-        <div class="hero__card-brand">Galvani · GM-300 Pro</div>
-        <h3 class="hero__card-title">Bluetooth vérnyomásmérő EKG funkcióval</h3>
-        <ul class="hero__card-feats">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Mobil applikáció (iOS/Android)</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Pitvarfibrilláció jelzés</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>EP-kártyára számolva</li>
-        </ul>
-        <div class="hero__card-price">
-          <span class="price__old">39 990 Ft</span>
-          <span class="price__new">32 490 Ft</span>
-          <span class="price__save">−19%</span>
-        </div>
-        <a href="#" class="btn btn--accent btn--full">Kosárba — holnap reggel itt</a>
-      </div>
-    </aside>
+    <div class="heroban__nav">
+      <button class="heroban__dot heroban__dot--active" aria-label="1. dia"></button>
+      <button class="heroban__dot" aria-label="2. dia"></button>
+      <button class="heroban__dot" aria-label="3. dia"></button>
+    </div>
   </div>
 </section>
 
@@ -228,7 +253,7 @@
         <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3v6m0 14v6M3 16h6m14 0h6M7 7l4 4m10 10 4 4M7 25l4-4m10-10 4-4"/></svg>
       </div>
       <h4>Szakmai konzultáció</h4>
-      <p>Mi vagyunk az importőr — minden EKG, CPAP, masszírozó beállítását kollégánk telefonon átvezeti.</p>
+      <p>Mi vagyunk az importőr — minden EKG, vérnyomásmérő, masszírozó beállítását kollégánk telefonon átvezeti.</p>
     </div>
     <div class="usp__item">
       <div class="usp__num">03</div>
@@ -257,81 +282,66 @@
         <span class="eyebrow">Böngéssz kategóriában</span>
         <h2 class="section-title">Mire van szükséged?</h2>
       </div>
-      <p class="section-head__sub">A két nagy fő-kategória — okos- és otthongyógyászat — alá rendezett, jól szűrhető tematikus blokkok. Minden kategória oldalán szakmai bevezető és gyors választási segéd.</p>
+      <p class="section-head__sub">Az okos- és otthongyógyászat alá rendezett, jól szűrhető tematikus blokkok. Minden kategória oldalán szakmai bevezető és gyors választási segéd.</p>
     </header>
 
     <div class="cats__grid">
-      <a href="#" class="cat cat--hero">
-        <div class="cat__bg cat__bg--smart">
-          <div class="cat__ill cat__ill--watch">
-            <div class="watch"><div class="watch__face"><div class="watch__hr">72</div><div class="watch__lbl">BPM</div></div><div class="watch__strap"></div></div>
-          </div>
+      <a href="#" class="icat icat--hero">
+        <div class="icat__media">
+          <img src="img/cat-smart.webp" alt="Okosgyógyászat — Viatom AirBP2" />
+          <span class="icat__media-label">412 termék</span>
         </div>
-        <div class="cat__body">
-          <span class="cat__count">412 termék · 28 márka</span>
+        <div class="icat__body">
+          <span class="icat__count">28 márka · saját import</span>
           <h3>Okosgyógyászat</h3>
-          <p>Applikációs vérnyomás, EKG, alvás, oxigén, mozgás — saját import.</p>
-          <span class="cat__cta">Böngészés <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></span>
+          <p>Applikációs vérnyomásmérők, EKG-k, alvásmonitorok, oxigénszint-mérők. Klinikai pontosság, mobillal.</p>
+          <span class="icat__cta">Böngészés <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></span>
         </div>
       </a>
 
-      <a href="#" class="cat">
-        <div class="cat__bg cat__bg--home">
-          <div class="cat__ill cat__ill--chair">
-            <div class="chair"><div class="chair__back"></div><div class="chair__seat"></div><div class="chair__wheel"></div><div class="chair__wheel chair__wheel--small"></div></div>
-          </div>
+      <a href="#" class="icat">
+        <div class="icat__media">
+          <img src="img/prod-foot-massage1.webp" alt="Naipo lábmasszírozó" style="object-fit:contain;padding:18px;background:linear-gradient(135deg,#F5EBDE,#E8D9B5);" />
+          <span class="icat__media-label">94 termék</span>
         </div>
-        <div class="cat__body">
-          <span class="cat__count">318 termék</span>
-          <h3>Otthongyógyászat</h3>
-          <p>Kerekesszék, járókeret, térdortézis, légtisztító, lépcsőjáró.</p>
-        </div>
-      </a>
-
-      <a href="#" class="cat">
-        <div class="cat__bg cat__bg--diag">
-          <div class="cat__ill cat__ill--stetho"></div>
-        </div>
-        <div class="cat__body">
-          <span class="cat__count">94 termék</span>
-          <h3>Orvosdiagnosztika</h3>
-          <p>Otoszkóp, derma­toszkóp, hallás­vizsgáló, professzionális mérőeszközök.</p>
+        <div class="icat__body">
+          <span class="icat__count">Naipo · prémium</span>
+          <h3>Masszírozók</h3>
+          <p>Láb-, ülés- és kézi masszírozók — boltban kipróbálhatók.</p>
         </div>
       </a>
 
-      <a href="#" class="cat">
-        <div class="cat__bg cat__bg--iot">
-          <div class="cat__ill cat__ill--bulb"></div>
+      <a href="#" class="icat">
+        <div class="icat__media">
+          <img src="img/cat-iot.webp" alt="Okos otthon — légtisztító" />
+          <span class="icat__media-label">68 termék</span>
         </div>
-        <div class="cat__body">
-          <span class="cat__count">12 termék</span>
+        <div class="icat__body">
+          <span class="icat__count">Egészséges otthon</span>
           <h3>Okos otthon</h3>
-          <p>Légszenzor, beltéri kamera, levegő­minőség, idős­biztonság.</p>
+          <p>Légtisztító, párásító, beltéri szenzorok, baba-szoba.</p>
         </div>
       </a>
 
-      <a href="#" class="cat cat--brand">
-        <div class="cat__brand-grid">
-          <span>GALVANI</span><span>Lifen</span><span>Viatom</span><span>Beurer</span><span>Wellue</span><span>Microlife</span>
+      <a href="#" class="icat">
+        <div class="icat__media">
+          <img src="img/cat-sport.webp" alt="Sport és fitness" />
+          <span class="icat__media-label">142 termék</span>
         </div>
-        <div class="cat__body">
-          <span class="cat__count">42 márka</span>
-          <h3>Márkák</h3>
-          <p>Saját importmárkáink és viszonteladott prémium gyártók.</p>
+        <div class="icat__body">
+          <span class="icat__count">Aktív életmód</span>
+          <h3>Sport &amp; mozgás</h3>
+          <p>Pulzusmérők, EKG-mellkasi pántok sportolóknak, regeneráció.</p>
         </div>
       </a>
 
-      <a href="#" class="cat cat--ep">
-        <div class="cat__bg cat__bg--ep">
-          <svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="6" y="10" width="68" height="42" rx="4"/>
-            <path d="M6 22h68M14 38h10M14 44h22"/>
-            <circle cx="58" cy="40" r="6"/>
-            <circle cx="65" cy="40" r="6"/>
-          </svg>
+      <a href="#" class="icat">
+        <div class="icat__media" style="background:linear-gradient(135deg,#E5F4F6,#C8E8EC);">
+          <img src="img/prod-bp2.webp" alt="Vérnyomásmérők" style="object-fit:contain;padding:24px;mix-blend-mode:multiply;" />
+          <span class="icat__media-label">36 termék</span>
         </div>
-        <div class="cat__body">
-          <span class="cat__count badge--ep">EP elszámolható</span>
+        <div class="icat__body">
+          <span class="icat__count">EP elszámolható</span>
           <h3>Egészségpénztár</h3>
           <p>Minden termék, amit EP-kártyára számolhatsz. Pár kattintásra.</p>
         </div>
@@ -358,134 +368,208 @@
 
     <div class="products__grid">
 
-      <!-- Card 1 -->
-      <article class="card">
-        <div class="card__media">
-          <div class="ph ph--cuff"></div>
-          <div class="card__badges">
+      <!-- Card 1 — BP2 -->
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-bp2.webp" alt="Viatom BP2 Connect Wi-Fi vérnyomásmérő és EKG monitor" />
+          <div class="icard__badges">
             <span class="badge badge--new">Új</span>
             <span class="badge badge--ep">EP elszámolható</span>
           </div>
-          <button class="card__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
-          <span class="card__sale">−19%</span>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <span class="icard__sale">−19%</span>
         </div>
-        <div class="card__body">
-          <div class="card__brand">Galvani</div>
-          <h3 class="card__title">GM-300 Pro Bluetooth vérnyomásmérő EKG-vel</h3>
-          <div class="card__meta">
-            <span class="card__stars">★★★★★ <em>4.9</em></span>
-            <span class="card__sep">·</span>
-            <span class="card__stock"><span class="dot dot--open"></span> raktáron</span>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">BP2 Connect Wi-Fi vérnyomásmérő és EKG monitor</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.9</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
           </div>
-          <div class="card__feats">
-            <span>App</span><span>AFib</span><span>iOS · Android</span>
+          <div class="icard__feats">
+            <span>App</span><span>EKG</span><span>iOS · Android</span>
           </div>
-          <div class="card__price">
-            <span class="price__old">39 990 Ft</span>
-            <span class="price__new">32 490 Ft</span>
+          <div class="icard__price">
+            <span><span class="price__old">59 900 Ft</span><span class="price__new">48 490 Ft</span></span>
           </div>
-          <div class="card__row">
+          <div class="icard__row">
             <a href="#" class="btn btn--primary btn--sm">Kosárba</a>
             <span class="ship">Holnap reggel itt</span>
           </div>
         </div>
       </article>
 
-      <!-- Card 2 -->
-      <article class="card">
-        <div class="card__media">
-          <div class="ph ph--massager"></div>
-          <div class="card__badges">
+      <!-- Card 2 — Foot massager -->
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-foot-massage2.webp" alt="Naipo MGF-836 lábmasszírozó légkompresszióval" />
+          <div class="icard__badges">
             <span class="badge badge--shop">Üzletben kipróbálható</span>
           </div>
-          <button class="card__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
         </div>
-        <div class="card__body">
-          <div class="card__brand">Lifen</div>
-          <h3 class="card__title">LF-Foot 9 lábmasszírozó · Shiatsu + meleg</h3>
-          <div class="card__meta">
-            <span class="card__stars">★★★★★ <em>4.8</em></span>
-            <span class="card__sep">·</span>
-            <span class="card__stock"><span class="dot dot--open"></span> raktáron</span>
+        <div class="icard__body">
+          <div class="icard__brand">Naipo</div>
+          <h3 class="icard__title">MGF-836 lábmasszírozó · légkompresszió + meleg</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.8</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
           </div>
-          <div class="card__feats">
+          <div class="icard__feats">
             <span>5 program</span><span>40–55 °C</span><span>3 fokozat</span>
           </div>
-          <div class="card__price">
-            <span class="price__new">89 900 Ft</span>
+          <div class="icard__price">
+            <span><span class="price__new">89 900 Ft</span></span>
           </div>
-          <div class="card__row">
+          <div class="icard__row">
             <a href="#" class="btn btn--primary btn--sm">Kosárba</a>
             <span class="ship">Ingyenes szállítás</span>
           </div>
         </div>
       </article>
 
-      <!-- Card 3 -->
-      <article class="card">
-        <div class="card__media">
-          <div class="ph ph--ekg"></div>
-          <div class="card__badges">
+      <!-- Card 3 — Checkme Pro -->
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-checkme-pro.webp" alt="Viatom Checkme Pro egészségmonitor" />
+          <div class="icard__badges">
             <span class="badge badge--mdr">Orvostechnikai eszköz</span>
             <span class="badge badge--ep">EP elszámolható</span>
           </div>
-          <button class="card__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
-          <span class="card__sale">−12%</span>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <span class="icard__sale">−12%</span>
         </div>
-        <div class="card__body">
-          <div class="card__brand">Wellue</div>
-          <h3 class="card__title">DuoEK-S otthoni 6-elvezetéses EKG</h3>
-          <div class="card__meta">
-            <span class="card__stars">★★★★★ <em>4.9</em></span>
-            <span class="card__sep">·</span>
-            <span class="card__stock"><span class="dot dot--open"></span> raktáron</span>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">Checkme Pro EKG · SpO₂ · alvásmonitor</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.9</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
           </div>
-          <div class="card__feats">
-            <span>6 elvezetés</span><span>App + PDF</span><span>30/300 s</span>
+          <div class="icard__feats">
+            <span>EKG</span><span>SpO₂</span><span>Alvás</span>
           </div>
-          <div class="card__price">
-            <span class="price__old">69 900 Ft</span>
-            <span class="price__new">61 490 Ft</span>
+          <div class="icard__price">
+            <span><span class="price__old">79 900 Ft</span><span class="price__new">69 900 Ft</span></span>
           </div>
-          <div class="card__row">
+          <div class="icard__row">
             <a href="#" class="btn btn--primary btn--sm">Kosárba</a>
             <span class="ship">Holnap reggel itt</span>
           </div>
         </div>
       </article>
 
-      <!-- Card 4 -->
-      <article class="card">
-        <div class="card__media">
-          <div class="ph ph--ring"></div>
-          <div class="card__badges">
+      <!-- Card 4 — Oxyfit ring -->
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-po6.webp" alt="Viatom PO6 OxyFit pulzoximéter folyamatos méréssel" />
+          <div class="icard__badges">
             <span class="badge badge--new">Új</span>
             <span class="badge badge--free">Ingyenes szállítás</span>
           </div>
-          <button class="card__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
         </div>
-        <div class="card__body">
-          <div class="card__brand">Viatom</div>
-          <h3 class="card__title">O2Ring alvási oxigén­szaturáció gyűrű</h3>
-          <div class="card__meta">
-            <span class="card__stars">★★★★★ <em>4.7</em></span>
-            <span class="card__sep">·</span>
-            <span class="card__stock"><span class="dot dot--open"></span> raktáron</span>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">PO6 OxyFit folyamatos pulzoximéter</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.7</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
           </div>
-          <div class="card__feats">
+          <div class="icard__feats">
             <span>SpO₂</span><span>Vibrációs riasztó</span><span>16 óra</span>
           </div>
-          <div class="card__price">
-            <span class="price__new">79 900 Ft</span>
-            <span class="price__pay">vagy <strong>26 633 Ft × 3</strong> · InstaCash</span>
+          <div class="icard__price">
+            <span><span class="price__new">39 900 Ft</span></span>
+            <span class="price__pay">vagy <strong>13 300 Ft × 3</strong> · InstaCash</span>
           </div>
-          <div class="card__row">
+          <div class="icard__row">
             <a href="#" class="btn btn--primary btn--sm">Kosárba</a>
             <span class="ship">Holnap reggel itt</span>
           </div>
         </div>
       </article>
 
+    </div>
+
+    <!-- ====== second row: 4 more cards ====== -->
+    <div class="products__grid" style="margin-top:20px;">
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-armfit-ekg.webp" alt="Viatom ArmFit BP2A vérnyomásmérő EKG funkcióval" />
+          <div class="icard__badges"><span class="badge badge--ep">EP elszámolható</span></div>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+        </div>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">ArmFit BP2A — vérnyomás + EKG egy mandzsettában</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.8</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
+          </div>
+          <div class="icard__feats"><span>Bluetooth</span><span>EKG</span><span>App</span></div>
+          <div class="icard__price"><span><span class="price__new">59 900 Ft</span></span></div>
+          <div class="icard__row"><a href="#" class="btn btn--primary btn--sm">Kosárba</a><span class="ship">Holnap reggel itt</span></div>
+        </div>
+      </article>
+
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-checkme-lite.webp" alt="Viatom Checkme Lite EKG és pulzusmonitor" />
+          <div class="icard__badges"><span class="badge badge--new">Új</span></div>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+          <span class="icard__sale">−15%</span>
+        </div>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">Checkme Lite hordozható EKG + SpO₂ monitor</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.9</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
+          </div>
+          <div class="icard__feats"><span>EKG</span><span>SpO₂</span><span>Színes kijelző</span></div>
+          <div class="icard__price"><span><span class="price__old">54 900 Ft</span><span class="price__new">46 990 Ft</span></span></div>
+          <div class="icard__row"><a href="#" class="btn btn--primary btn--sm">Kosárba</a><span class="ship">Holnap reggel itt</span></div>
+        </div>
+      </article>
+
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-massage-gun.webp" alt="Naipo NP-MG01 ergonomikus masszázspisztoly" />
+          <div class="icard__badges"><span class="badge badge--shop">Üzletben kipróbálható</span></div>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+        </div>
+        <div class="icard__body">
+          <div class="icard__brand">Naipo</div>
+          <h3 class="icard__title">NP-MG01 ergonomikus masszázspisztoly</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.7</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
+          </div>
+          <div class="icard__feats"><span>5 fokozat</span><span>4 fej</span><span>USB-C</span></div>
+          <div class="icard__price"><span><span class="price__new">34 990 Ft</span></span></div>
+          <div class="icard__row"><a href="#" class="btn btn--primary btn--sm">Kosárba</a><span class="ship">Holnap reggel itt</span></div>
+        </div>
+      </article>
+
+      <article class="icard">
+        <div class="icard__media">
+          <img src="img/prod-scale.webp" alt="Viatom P1 okos személymérleg testanalizáló" />
+          <div class="icard__badges"><span class="badge badge--ep">EP elszámolható</span></div>
+          <button class="icard__wish" aria-label="Kedvenc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>
+        </div>
+        <div class="icard__body">
+          <div class="icard__brand">Viatom</div>
+          <h3 class="icard__title">P1 okos személymérleg testanalizáló applikációval</h3>
+          <div class="icard__meta">
+            <span class="icard__stars">★★★★★ <em>4.6</em></span>
+            <span><span class="dot dot--open"></span> raktáron</span>
+          </div>
+          <div class="icard__feats"><span>16 érték</span><span>App</span><span>Akkus</span></div>
+          <div class="icard__price"><span><span class="price__new">29 990 Ft</span></span></div>
+          <div class="icard__row"><a href="#" class="btn btn--primary btn--sm">Kosárba</a><span class="ship">Holnap reggel itt</span></div>
+        </div>
+      </article>
     </div>
 
     <div class="products__foot">
@@ -494,13 +578,22 @@
   </div>
 </section>
 
+<!-- ============================================================= SECONDARY BANNER — EKG ============================================================= -->
+<section style="padding:0;background:var(--cream);">
+  <div class="container" style="padding-block:32px;">
+    <a href="#" style="display:block;border-radius:24px;overflow:hidden;border:1px solid var(--border);box-shadow:0 30px 60px -30px rgba(8,72,80,.2);transition:transform .25s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+      <img src="img/banner-ekg.webp" alt="EKG mérés otthon — már a zsebedben is elfér" style="display:block;width:100%;height:auto;" />
+    </a>
+  </div>
+</section>
+
 <!-- ============================================================= AI ASSISTANT BANNER ============================================================= -->
 <section class="ai">
   <div class="container ai__grid">
     <div class="ai__copy">
       <span class="eyebrow eyebrow--invert">EKG kisokos · AI-asszisztens</span>
-      <h2 class="ai__title">Nem tudod, milyen EKG-re van szükséged?</h2>
-      <p class="ai__lede">3 kérdéssel kiválasztjuk neked a 24 modellből a megfelelőt — figyelembe véve a panaszt, az életkört, a használat gyakoriságát és azt is, hogy applikációval vagy nélkül szeretnéd.</p>
+      <h2 class="ai__title">Nem tudod, melyik EKG-re van szükséged?</h2>
+      <p class="ai__lede">3 kérdéssel kiválasztjuk neked a 24 Viatom modellből a megfelelőt — figyelembe véve a panaszt, az életkort, a használat gyakoriságát és azt is, hogy applikációval vagy nélkül szeretnéd.</p>
       <div class="ai__cta">
         <a href="#" class="btn btn--invert">Indítsuk el — 60 másodperc</a>
         <a href="#" class="btn btn--invert-ghost">Vagy beszélj kollégánkkal — +36 1 700 0000</a>
@@ -533,13 +626,13 @@
   </div>
 </section>
 
-<!-- ============================================================= STORE VISIT ============================================================= -->
+<!-- ============================================================= STORE — REAL PHOTOS ============================================================= -->
 <section class="store">
   <div class="container store__grid">
     <div class="store__copy">
       <span class="eyebrow">Bemutatóterem · Budapest XIII.</span>
       <h2 class="section-title">Próbáld ki, mielőtt megveszed.</h2>
-      <p class="store__lede">Az országban egyedülálló módon nálunk <strong>5 különböző lábmasszírozót</strong>, 8 vérnyomásmérőt és minden CPAP-modellünket fizikailag is kipróbálhatod. A kollégánk szakmailag végigvezet — nem értékesítő, hanem konzulens.</p>
+      <p class="store__lede">Az országban egyedülálló módon nálunk <strong>5 különböző lábmasszírozót</strong>, 8 vérnyomásmérőt és minden Viatom EKG-modellünket fizikailag is kipróbálhatod. A kollégánk szakmailag végigvezet — nem értékesítő, hanem konzulens.</p>
       <ul class="store__list">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Személyes átvétel — akár 30 percen belül</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5L20 7"/></svg>Helyszíni EP-kártyás fizetés</li>
@@ -557,7 +650,7 @@
         </div>
         <div>
           <span class="store__lbl">Hívd</span>
-          <strong>+36 1 700 0000<br/><em>info@okosgyogyaszat.hu</em></strong>
+          <strong>+36 1 700 0000<br/><em>info@smartmedical.hu</em></strong>
         </div>
       </div>
       <div class="store__cta">
@@ -565,40 +658,28 @@
         <a href="#" class="btn btn--ghost">Időpont foglalása konzultációra</a>
       </div>
     </div>
-    <div class="store__map">
-      <div class="map">
-        <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-          <defs>
-            <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
-              <path d="M60 0H0V60" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <rect width="600" height="600" fill="url(#grid)" />
-          <path d="M-20 200 Q200 220 320 180 T620 240" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="22" stroke-linecap="round"/>
-          <path d="M120 -10 Q160 220 280 360 T420 620" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="14" stroke-linecap="round"/>
-          <path d="M-10 460 Q200 440 360 480 T620 460" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
-          <path d="M380 -10 Q420 220 540 380 T580 620" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="8" stroke-linecap="round"/>
-          <circle cx="120" cy="120" r="40" fill="currentColor" opacity=".06"/>
-          <circle cx="500" cy="400" r="60" fill="currentColor" opacity=".06"/>
-          <circle cx="200" cy="500" r="50" fill="currentColor" opacity=".06"/>
-        </svg>
-        <div class="map__pin">
-          <div class="map__pin-ring"></div>
-          <div class="map__pin-dot"></div>
-          <div class="map__pin-card">
-            <strong>Smartmedical bemutatóterem</strong>
-            <span>Váci út 178. · Nyitva most</span>
-          </div>
-        </div>
-        <div class="map__compass">
-          <span>N</span>
-        </div>
+
+    <div class="istore__photos">
+      <div>
+        <img src="img/store-inside.webp" alt="Smartmedical bemutatóterem belső tér" />
+        <span class="istore__open-pill"><span class="dot dot--open"></span>Most nyitva — Konzulens elérhető</span>
+        <span class="istore__photo-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 28V12l11-8 11 8v16"/></svg>
+          Bemutatóterem · belül
+        </span>
+      </div>
+      <div>
+        <img src="img/store-outside.webp" alt="Smartmedical üzlet külső kép, Váci út 178." />
+        <span class="istore__photo-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/></svg>
+          Váci út 178. · bejárat
+        </span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================================================= WHY US — DETAILED ============================================================= -->
+<!-- ============================================================= WHY US ============================================================= -->
 <section class="why">
   <div class="container">
     <header class="section-head section-head--center">
@@ -615,7 +696,7 @@
       <div class="why__item">
         <div class="why__num">14<em>év</em></div>
         <h3>Importőr · márkaképviselet</h3>
-        <p>2010 óta. A Galvani, a Lifen és a Viatom termékek hivatalos magyar forgalmazói vagyunk. Garanciális ügy, szerviz, applikáció-támogatás — minden közvetlenül nálunk.</p>
+        <p>2010 óta. A Viatom és a Naipo termékek hivatalos magyar forgalmazói vagyunk. Garanciális ügy, szerviz, applikáció-támogatás — minden közvetlenül nálunk.</p>
       </div>
       <div class="why__item">
         <div class="why__num">5.0<em>/5</em></div>
@@ -643,46 +724,42 @@
     </header>
     <div class="blog__grid">
       <a href="#" class="post post--lead">
-        <div class="post__media post__media--lead">
-          <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice">
-            <rect width="400" height="280" fill="#0A4A4E"/>
-            <path d="M0 160 L40 158 L60 140 L70 200 L80 80 L100 180 L130 156 L170 162 L210 140 L240 210 L260 70 L280 180 L320 156 L400 156" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="3"/>
-            <circle cx="320" cy="80" r="40" fill="#E87B4A" opacity=".9"/>
-          </svg>
+        <div class="post__media post__media--lead" style="aspect-ratio:4/2.5;overflow:hidden;">
+          <img src="img/blog-40plus.webp" alt="Egészség 40 felett" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <div class="post__body">
-          <span class="post__cat">EKG kisokos</span>
-          <h3>Hogyan válassz otthoni EKG-t — 24 készülék, 4 döntési szempont</h3>
-          <p>Pitvarfibrilláció, applikáció-támogatás, elvezetésszám, idős használat. Kollégánk, dr. K. szakmai vezetése.</p>
+          <span class="post__cat">Egészség 40+</span>
+          <h3>Megelőzés 40 felett — 6 vizsgálat, amit otthon is el tudsz végezni</h3>
+          <p>Vérnyomás, EKG, oxigén, alvás, súly, testanalízis. Kollégánk, dr. K. szakmai vezetése.</p>
           <span class="post__date">2026. május 9.</span>
         </div>
       </a>
       <a href="#" class="post">
-        <div class="post__media">
-          <div class="post__ph" style="--c1:#E8F4F3;--c2:#0A4A4E"></div>
+        <div class="post__media" style="aspect-ratio:4/3;overflow:hidden;">
+          <img src="img/blog-allergy.webp" alt="Allergia ellen" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <div class="post__body">
-          <span class="post__cat">CPAP</span>
-          <h3>Új a CPAP-világban? — első 7 nap útmutató</h3>
+          <span class="post__cat">Allergia</span>
+          <h3>Pollenszezon — 5 készülék, ami enyhít a tüneteken</h3>
           <span class="post__date">2026. május 4.</span>
         </div>
       </a>
       <a href="#" class="post">
-        <div class="post__media">
-          <div class="post__ph" style="--c1:#FBEDDF;--c2:#E87B4A"></div>
+        <div class="post__media" style="aspect-ratio:4/3;overflow:hidden;">
+          <img src="img/cat-sport.webp" alt="Sport pulzusmérő" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <div class="post__body">
-          <span class="post__cat">Vérnyomás</span>
-          <h3>Mikor pontatlan a vérnyomás­mérőd? — 6 gyakori hiba</h3>
+          <span class="post__cat">Sport</span>
+          <h3>Mellkasi pulzusmérő vs. csuklóra — mikor melyik a pontosabb?</h3>
           <span class="post__date">2026. április 28.</span>
         </div>
       </a>
       <a href="#" class="post">
-        <div class="post__media">
-          <div class="post__ph" style="--c1:#EDEAE0;--c2:#1A1A1A"></div>
+        <div class="post__media" style="aspect-ratio:4/3;overflow:hidden;">
+          <img src="img/cat-iot.webp" alt="Okos otthon — légtisztító" style="width:100%;height:100%;object-fit:cover;" />
         </div>
         <div class="post__body">
-          <span class="post__cat">Pénztár</span>
+          <span class="post__cat">Okos otthon</span>
           <h3>EP-kártya 2026 — mit lehet, mit nem szabad elszámolni</h3>
           <span class="post__date">2026. április 22.</span>
         </div>
@@ -696,7 +773,7 @@
   <div class="container news__inner">
     <div class="news__copy">
       <span class="eyebrow eyebrow--invert">3 000 Ft kupon</span>
-      <h2 class="news__title">Iratkozz fel — és máris kapsz egy <em>3 000 Ft</em>-os kupont a első rendelésedhez.</h2>
+      <h2 class="news__title">Iratkozz fel — és máris kapsz egy <em>3 000 Ft</em>-os kupont az első rendelésedhez.</h2>
       <p class="news__sub">Havi 1 e-mail. Szakmai írások, akciók, új termékek. Lemondás egy kattintással.</p>
     </div>
     <form class="news__form" onsubmit="return false">
@@ -710,30 +787,27 @@
   </div>
 </section>
 
-<!-- ============================================================= TRUST RIBBON — payments + shipping ============================================================= -->
-<section class="ribbon">
-  <div class="container ribbon__inner">
-    <div class="ribbon__col">
-      <span class="ribbon__lbl">Fizetés</span>
-      <div class="ribbon__row">
-        <span class="logo-chip">SimplePay</span>
-        <span class="logo-chip">Stripe</span>
-        <span class="logo-chip">Barion</span>
-        <span class="logo-chip logo-chip--alt">Előreutalás</span>
-        <span class="logo-chip logo-chip--alt">EP-kártya</span>
-        <span class="logo-chip logo-chip--alt">Cofidis hitel</span>
-        <span class="logo-chip logo-chip--alt">InstaCash 3 részlet</span>
+<!-- ============================================================= PARTNERS — REAL LOGOS ============================================================= -->
+<section class="partners">
+  <div class="container partners__grid">
+    <div class="partners__col">
+      <span class="partners__lbl">Fizetés</span>
+      <div class="partners__row">
+        <img src="img/partner-simplepay.png" alt="SimplePay by OTP Mobil" class="partner-logo" />
+        <img src="img/partner-instacash.png" alt="InstaCash részletfizetés" class="partner-logo" />
+        <span class="partner-chip partner-chip--ep">EP-kártya</span>
+        <span class="partner-chip">Előreutalás</span>
+        <span class="partner-chip">Utánvét</span>
       </div>
     </div>
-    <div class="ribbon__col">
-      <span class="ribbon__lbl">Szállítás</span>
-      <div class="ribbon__row">
-        <span class="logo-chip">DPD</span>
-        <span class="logo-chip">GLS</span>
-        <span class="logo-chip">Pakéta</span>
-        <span class="logo-chip">MPL</span>
-        <span class="logo-chip">Sprinter</span>
-        <span class="logo-chip logo-chip--alt">Csomagautomaták</span>
+    <div class="partners__col">
+      <span class="partners__lbl">Szállítás</span>
+      <div class="partners__row">
+        <img src="img/partner-gls.png" alt="GLS futárszolgálat" class="partner-logo" />
+        <span class="partner-chip">MPL</span>
+        <span class="partner-chip">Foxpost</span>
+        <span class="partner-chip">Csomagautomaták</span>
+        <span class="partner-chip">Személyes átvétel</span>
       </div>
     </div>
   </div>
@@ -744,24 +818,21 @@
   <div class="container">
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="logo logo--invert">
-          <span class="logo__mark"><svg viewBox="0 0 36 36" fill="none"><path d="M18 4c7.7 0 14 6.3 14 14s-6.3 14-14 14S4 25.7 4 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M11 18h14M18 11v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="currentColor"/></svg></span>
-          <span class="logo__type"><span class="logo__name">okos<em>gyógyászat</em></span><span class="logo__tag">smartmedical · 2009 óta</span></span>
-        </div>
-        <p>Az okosgyógyászat hivatalos importőre és márkaképviselete Magyarországon. Klinikai pontosság, alkalmazott okostechnológia, valós szakmai konzultáció.</p>
+        <img src="img/logo.png" alt="Smart Medical &amp; Home" class="logo-img logo-img--footer" />
+        <p>A Viatom és Naipo termékek hivatalos magyarországi importőre. Klinikai pontosság, alkalmazott okostechnológia, valós szakmai konzultáció. 2010 óta.</p>
         <div class="footer__contact">
           <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0Z"/></svg>1138 Budapest, Váci út 178.</a>
           <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>+36 1 700 0000</a>
-          <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@okosgyogyaszat.hu</a>
+          <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@smartmedical.hu</a>
         </div>
       </div>
       <div class="footer__col">
         <h5>Kategóriák</h5>
         <a href="#">Okosgyógyászat</a>
         <a href="#">Otthongyógyászat</a>
-        <a href="#">Orvosdiagnosztika</a>
+        <a href="#">Masszírozók</a>
         <a href="#">Okos otthon</a>
-        <a href="#">Galvani · Lifen</a>
+        <a href="#">Viatom · Naipo</a>
         <a href="#">EP-elszámolható</a>
         <a href="#">Akciók</a>
       </div>
@@ -780,7 +851,7 @@
         <a href="#">Bemutatóterem</a>
         <a href="#">Blog</a>
         <a href="#">Karrier</a>
-        <a href="#">Viszonteladói partner­ség</a>
+        <a href="#">Viszonteladói partnerség</a>
         <a href="#">Sajtó</a>
       </div>
       <div class="footer__col">

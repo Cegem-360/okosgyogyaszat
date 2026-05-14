@@ -22,9 +22,9 @@ function TweaksApp() {
           value={t.palette}
           onChange={(v) => setTweak("palette", v)}
           options={[
-            { value: "petrol",   label: "Petrol" },
-            { value: "ocean",    label: "Ocean" },
-            { value: "forest",   label: "Forest" },
+            { value: "petrol",   label: "Brand" },
+            { value: "deep",     label: "Deep teal" },
+            { value: "magenta",  label: "Magenta" },
             { value: "graphite", label: "Graphite" },
           ]}
         />
